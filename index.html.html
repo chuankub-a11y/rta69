@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Premium Web App Edition</title>
+<style>
+:root{--p:#0f766e;--s:#2563eb;--bg:#eef4f8;--card:#fff;}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:var(--bg);color:#233}
+.hero{background:linear-gradient(135deg,#0f766e,#2563eb);color:#fff;padding:80px 22px;text-align:center}
+.hero h1{margin:0;font-size:2.8rem}
+.hero p{max-width:780px;margin:18px auto;line-height:1.7}
+.start{display:inline-block;padding:14px 30px;border-radius:999px;background:#fff;color:#0f766e;text-decoration:none;font-weight:bold}
+.wrap{max-width:1200px;margin:-40px auto 30px;padding:0 18px}
+.topgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px}
+.box,.card{background:var(--card);border-radius:22px;box-shadow:0 12px 30px rgba(0,0,0,.08)}
+.box{padding:20px;text-align:center}
+.search{margin:24px 0}
+.search input{width:100%;padding:16px;border:none;border-radius:18px;font-size:16px;box-shadow:0 8px 22px rgba(0,0,0,.08)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:22px}
+.card{padding:22px;transition:.25s}
+.card:hover{transform:translateY(-6px)}
+.header{display:flex;gap:14px;align-items:center}
+.avatar{width:60px;height:60px;border-radius:18px;background:linear-gradient(135deg,#0f766e,#2563eb);display:flex;align-items:center;justify-content:center;font-size:28px;color:#fff}
+.buttons{display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:10px;margin-top:18px}
+.btn{background:#0f766e;color:#fff;text-decoration:none;text-align:center;padding:11px;border-radius:12px;font-weight:bold}
+footer{text-align:center;padding:30px;color:#667}
+</style>
+<script>
+function f(){
+ const q=document.getElementById('q').value.toLowerCase();
+ document.querySelectorAll('.card').forEach(c=>c.style.display=c.innerText.toLowerCase().includes(q)?'block':'none');
+}
+</script>
+</head>
+<body>
+<section class="hero">
+<h1>📚 คลังความรู้ ยศ.ทบ. ปี 69</h1>
+<p>Premium Web App Edition • ศูนย์รวมข้อสอบฝึกทำฟรี 33 ชุด ออกแบบสำหรับใช้งานผ่าน LINE OA โดยเฉพาะ</p>
+<a href="#content" class="start">เริ่มใช้งาน</a>
+</section>
+
+<div class="wrap" id="content">
+<div class="topgrid">
+<div class="box"><h2>33</h2><div>ชุดข้อสอบฟรี</div></div>
+<div class="box"><h2>6</h2><div>รายวิชา</div></div>
+<div class="box"><h2>3</h2><div>Mock Test</div></div>
+<div class="box"><h2>Responsive</h2><div>Mobile Ready</div></div>
+</div>
+
+<div class="search"><input id="q" onkeyup="f()" placeholder="🔍 ค้นหารายวิชา"></div>
+
+<div class="grid">
+
+<div class="card">
+<div class="header"><div class="avatar">🧮</div><div><h3>คำนวณ</h3><span>5 ชุดข้อสอบ</span></div></div>
+<div class="buttons"><a class="btn" href="https://forms.gle/hTGhaf1NtXL7dUFN9" target="_blank">ชุด 1</a><a class="btn" href="https://forms.gle/buwAH4N32LpYhdxK7" target="_blank">ชุด 2</a><a class="btn" href="https://forms.gle/22u7PqfJbuYLU3sVA" target="_blank">ชุด 3</a><a class="btn" href="https://forms.gle/qf9jLcZCd9zxG6BR6" target="_blank">ชุด 4</a><a class="btn" href="https://forms.gle/phnLdMFXqiDW35n47" target="_blank">ชุด 5</a></div>
+</div>
+
+<div class="card">
+<div class="header"><div class="avatar">🧠</div><div><h3>เหตุผล</h3><span>5 ชุดข้อสอบ</span></div></div>
+<div class="buttons"><a class="btn" href="https://forms.gle/giBw2q5RL23GBpvAA" target="_blank">ชุด 1</a><a class="btn" href="https://forms.gle/NJr3YZHwjVFTnPmy6" target="_blank">ชุด 2</a><a class="btn" href="https://forms.gle/D5yMSaRkNXY1PtVt8" target="_blank">ชุด 3</a><a class="btn" href="https://forms.gle/RdSsAii9wfnNssaE9" target="_blank">ชุด 4</a><a class="btn" href="https://forms.gle/arJFqGMEFawAmXyXA" target="_blank">ชุด 5</a></div>
+</div>
+
+<div class="card">
+<div class="header"><div class="avatar">📖</div><div><h3>ภาษาไทย</h3><span>5 ชุดข้อสอบ</span></div></div>
+<div class="buttons"><a class="btn" href="https://forms.gle/ARLxWc6okkM67YKt8" target="_blank">ชุด 1</a><a class="btn" href="https://forms.gle/BNta7v5KGHgEQwwi9" target="_blank">ชุด 2</a><a class="btn" href="https://forms.gle/LwfdCp27o4baDFXN8" target="_blank">ชุด 3</a><a class="btn" href="https://forms.gle/XH73Y7QANA6YZvTn8" target="_blank">ชุด 4</a><a class="btn" href="https://forms.gle/mTwvgAa3Z4X1YT2u5" target="_blank">ชุด 5</a></div>
+</div>
+
+<div class="card">
+<div class="header"><div class="avatar">🌍</div><div><h3>ภาษาอังกฤษ</h3><span>5 ชุดข้อสอบ</span></div></div>
+<div class="buttons"><a class="btn" href="https://forms.gle/qgMoNCNvm4Th9TYs9" target="_blank">ชุด 1</a><a class="btn" href="https://forms.gle/erURQi4Rg7oGSZJx8" target="_blank">ชุด 2</a><a class="btn" href="https://forms.gle/nERw9W2jmKwS9BHs5" target="_blank">ชุด 3</a><a class="btn" href="https://forms.gle/dqDwd1Q43BEjJ3aE8" target="_blank">ชุด 4</a><a class="btn" href="https://forms.gle/RDXcyFupk9tYkNWr8" target="_blank">ชุด 5</a></div>
+</div>
+
+<div class="card">
+<div class="header"><div class="avatar">⚖️</div><div><h3>ข้าราชการที่ดี</h3><span>5 ชุดข้อสอบ</span></div></div>
+<div class="buttons"><a class="btn" href="https://forms.gle/Wo9ZkWMm9diL5Jxx8" target="_blank">ชุด 1</a><a class="btn" href="https://forms.gle/dHHaVXcDpCSiGQDT7" target="_blank">ชุด 2</a><a class="btn" href="https://forms.gle/ggstqaSJLgqt2TUU7" target="_blank">ชุด 3</a><a class="btn" href="https://forms.gle/3SeHQhyJnpZknNGV8" target="_blank">ชุด 4</a><a class="btn" href="https://forms.gle/nGvQ5oFMR7daVcWC7" target="_blank">ชุด 5</a></div>
+</div>
+
+<div class="card">
+<div class="header"><div class="avatar">📝</div><div><h3>ความรู้ทางทหาร</h3><span>5 ชุดข้อสอบ</span></div></div>
+<div class="buttons"><a class="btn" href="https://forms.gle/DggGhNf9sWLiC1Ah9" target="_blank">ชุด 1</a><a class="btn" href="https://forms.gle/WGiWHVFfwmtQGALs6" target="_blank">ชุด 2</a><a class="btn" href="https://forms.gle/SLhCL8x47HBUNnE2A" target="_blank">ชุด 3</a><a class="btn" href="https://forms.gle/Q1CrL6QAf5MEin8z7" target="_blank">ชุด 4</a><a class="btn" href="https://forms.gle/tAivjnjNY7GbbpYK8" target="_blank">ชุด 5</a></div>
+</div>
+
+<div class="card">
+<div class="header"><div class="avatar">🎯</div><div><h3>Mock Test 120 ข้อ</h3><span>3 ชุดข้อสอบ</span></div></div>
+<div class="buttons"><a class="btn" href="https://forms.gle/ZRudftfdtMJXE9EJ8" target="_blank">ชุด 1</a><a class="btn" href="https://forms.gle/mLwYPoYUDyLDKue8A" target="_blank">ชุด 2</a><a class="btn" href="https://forms.gle/5iWFyg8evYctXZgm9" target="_blank">ชุด 3</a></div>
+</div>
+
+</div>
+</div>
+
+<footer>
+Premium Web App Edition • ไม่มีการใช้ตรา โลโก้ หรือสัญลักษณ์ของหน่วยงาน • จัดทำเพื่อการศึกษา
+</footer>
+</body>
+</html>
